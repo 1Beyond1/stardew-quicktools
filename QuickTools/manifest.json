@@ -1,0 +1,9 @@
+{
+  "Name": "QuickTools",
+  "Author": "local",
+  "Version": "1.0.0",
+  "Description": "Quick tools.",
+  "UniqueID": "local.QuickTools",
+  "EntryDll": "QuickTools.dll",
+  "MinimumApiVersion": "4.0.0"
+}
